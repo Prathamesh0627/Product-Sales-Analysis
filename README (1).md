@@ -16,7 +16,6 @@ Exploratory data analysis of an electronics product-rating dataset with about 1.
 - [Future Improvements](#future-improvements)
 - [Repository Files](#repository-files)
 - [How to Run](#how-to-run)
-- [Author](#author)
 
 ## Project Overview
 
@@ -138,10 +137,3 @@ The brand and category percentages are shares among the top 5 only, not among al
 2. Install the libraries: `pip install pandas numpy matplotlib seaborn jupyter`
 3. Place `electronics.csv` in the same folder as the notebook, and change the path in the data-loading cell from `/content/electronics.csv` to `electronics.csv`.
 4. Open `Product_Sales_Analysis.ipynb` in Jupyter Notebook or Google Colab and run all cells.
-
-## Author
-
-**Your Name**
-
-- LinkedIn: [your-linkedin-url](https://www.linkedin.com/)
-- GitHub: [your-github-url](https://github.com/)
